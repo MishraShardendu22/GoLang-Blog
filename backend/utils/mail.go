@@ -170,7 +170,7 @@ func MailSender(sender string, otp int, wg *sync.WaitGroup) {
         </div>
         <div class="links">
             <a href="https://github.com/MIshraShardendu22" target="_blank">Visit the Creator - GitHub</a>
-            <a href="https://www.linkedin.com/in/shardendumishra22/" target="_blank">Visit the Creator - LinkedIn</a>
+            <a href="https://www.linkedin.com/in/mishrashardendu22/" target="_blank">Visit the Creator - LinkedIn</a>
         </div>
         <div class="footer">
             <p>With creativity and passion,<br>The Blog Team</p>
